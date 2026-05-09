@@ -221,7 +221,3 @@ saved_model/
 - 🎯 Combine both approaches for better accuracy
 
 ---
-
-## 👩‍💻 Author
-
-**Gayathri VR** — Built with ❤️ using OpenCV, MediaPipe & TensorFlow
