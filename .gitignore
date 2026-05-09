@@ -1,0 +1,10 @@
+saved_model/
+__pycache__/
+*.pyc
+.env
+.venv/
+venv/
+*.h5
+*.ckpt
+training_today/
+*.png

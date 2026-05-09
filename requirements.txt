@@ -1,0 +1,13 @@
+tensorflow>=2.0.0
+keras
+opencv-python
+mediapipe
+numpy
+pandas
+matplotlib
+scikit-learn
+pynput
+pyautogui
+screen-brightness-control
+imutils
+pydirectinput
