@@ -10,15 +10,10 @@ A real-time computer vision project that explores **two approaches** to hand ges
  
 ### 🎵 Spotify Control (OpenCV + MediaPipe)
 <!-- Option A (recommended): drag & drop the .mp4 into the GitHub README editor and paste the generated link here -->
-https://github.com/Gayathri2602-art/Automated-Gesture-Control-/raw/main/assets/videos/spotify_demo.mp4
- 
-<!-- Option B: clickable thumbnail that opens the video -->
-<!-- [![Spotify Demo](assets/images/spotify_demo_thumb.png)](assets/videos/spotify_demo.mp4) -->
+▶️ [Watch the demo video](https://drive.google.com/file/d/1J4h5ge1OsYJOiNrJVxxQPPVv9F3XC_x2/view?usp=sharing)
  
 ### 🏔️ Hill Climbing Game (OpenCV + MediaPipe)
-https://github.com/Gayathri2602-art/Automated-Gesture-Control-/raw/main/assets/videos/hillclimb_demo.mp4
- 
-<!-- [![Hill Climb Demo](assets/images/hillclimb_demo_thumb.png)](assets/videos/hillclimb_demo.mp4) -->
+▶️ [Watch the demo video](https://drive.google.com/file/d/1irD6ZhNKyA5Mc223zc8QTqMsS4HnTugf/view?usp=sharing)
  
 ---
  
